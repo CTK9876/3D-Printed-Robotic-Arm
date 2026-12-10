@@ -2,7 +2,7 @@
 
 ## Process
 
-The custom-designed mechanical components were fabricated with a **Bambu Lab P1S** using FDM printing.
+The custom-designed mechanical components were fabricated using **PLA filament** on a **Bambu Lab P1S** using FDM printing. The printer was equipment made available for the build, not a purchased robot component. The PLA manufacturer is unknown.
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,7 @@ Review each part for:
 - Orientation of layers at stressed bracket features.
 - Print quality around mating or sliding surfaces.
 
-**Print profile data (temperature, nozzle size, layer height, walls, infill, supports and filament) has not yet been supplied.** Those numbers should be copied from the actual slicer project or project notes.
+**Print profile data** (temperature, nozzle size, layer height, walls, infill, supports and brand of PLA filament) has not yet been supplied. The material family (**PLA**) is known, but the remaining parameters must come from actual slicer files or project notes.
 
 ## Assembly sequence (high level)
 
@@ -40,6 +40,14 @@ Review each part for:
 
 The exact screw order, fastener sizes, and joint reference positions require the final CAD and prototype photos to confirm.
 
+## Assembly fasteners and measuring tools
+
+- **Fgruh M3 assortment kit:** Purchased M3 screws, nuts and washers used for mechanical assembly. The kit contains 750 pieces, **not** 750 parts installed in the robot; installed lengths and counts remain to be documented.
+- **Hillman steel Phillips pan-head sheet-metal screws (1/2 in long):** Used to mount electronics inside the custom printed control box. Exact thread diameter and installed count are not yet verified from the retail package.
+- **Esydon digital caliper:** Used for measuring components and evaluating fit. This is an inspection tool, not a part of the robot.
+
+See the full [Bill of Materials & Procurement](../Electronics/COMPONENTS.md) for links and component-versus-equipment distinctions.
+
 ## Design-for-manufacture observations
 
 The project included evaluation of arm plates, shoulder U-bracket, spacers, gripper gear and electronic enclosure printing, including orientation/support choices and component reprints. Document each major revision with a before/after image and reason.
@@ -47,7 +55,7 @@ The project included evaluation of arm plates, shoulder U-bracket, spacers, grip
 ## Items to add
 
 - Printer/slicer profile screenshots (per part when settings differ).
-- Filament type and brand, optional print times and material usage.
+- PLA brand, print times and material usage (if recorded).
 - Fastener sizes and physical assembly drawing.
 - Photos from assembly and fit checks.
 
