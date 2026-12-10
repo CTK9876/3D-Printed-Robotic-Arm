@@ -18,13 +18,28 @@
 - Assembled physical robotic arm with base, mechanical links, gripper, and separate two-joystick controller.
 - Real assembled-prototype photos are in [`Images/Final-Assembly`](../Images/Final-Assembly/).
 
+## Hardware & materials identified by project owner
+
+- **Microcontroller:** ELEGOO Mega 2560 R3, one unit.
+- **PWM driver:** PCA9685 16-channel / 12-bit board, one unit.
+- **Main actuators:** ANNIMOS 270° servo (base); ANNIMOS 180° servos (shoulder and elbow). Exact variant model numbers and measured torque are pending.
+- **Gripper actuator:** MG90S micro servo, one unit installed; purchased as a two-piece pack.
+- **Manual input:** Two Teyleten Robot dual-axis XY joysticks.
+- **Power:** SHNITPWR adjustable supply set to **6 V DC** by operator; product listed for **10 A / 120 W maximum**. Load current and actual delivered voltage have not been measured here.
+- **Power distribution/interconnects:** JAMHER terminal blocks, 5.5 × 2.1 mm DC jack and ELEGOO Dupont jumper-wire kit.
+- **Fasteners:** Fgruh M3 assortment; Hillman Phillips pan-head 1/2 in sheet-metal screws for internal controller mounting.
+- **Printed material:** PLA, manufacturer unknown. **Printer:** Bambu Lab P1S (used but not purchased for this build).
+- **Inspection tool:** Esydon digital caliper (not installed on robot).
+
+All procurement links and component roles are recorded in [BOM & Procurement](../Electronics/COMPONENTS.md). **User-identified purchase models and reported settings must not be confused with independent hardware measurements.**
+
 ## Still needs confirmation
 
-- [ ] Exact MCU and actuator models, torque/rated voltage
-- [ ] Servo PSU voltage/current and verified as-built schematic
+- [ ] Exact ANNIMOS servo variant codes, safe PWM pulse widths, torque and stall/rated current
+- [ ] Physical I²C wiring, actual supply voltage/current under load and verified as-built schematic
 - [ ] Physical joint axis count and usable rotation ranges
 - [ ] Overall dimensions, reach, total mass, gripper jaw opening
-- [ ] Filament type and slicer profiles
+- [ ] PLA manufacturer and final slicer/print profiles
 - [ ] STEP and STL exports and the revision used for fabrication
 - [ ] Formal startup, joint travel, gripper and stability test results
 - [ ] Demo video demonstrating actual operation

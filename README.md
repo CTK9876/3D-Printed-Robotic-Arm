@@ -33,7 +33,7 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 | Discipline | Open technical resource | What you will find |
 | :--- | :--- | :--- |
 | **Mechanical design & CAD** | [Mechanical Design Report](Documentation/MECHANICAL_DESIGN.md) · [CAD Design Gallery](#cad-design-gallery) | Onshape assembly, assembly drawing, and design decisions for the base, links, servo mounts, and geared gripper |
-| **Electronics & wiring** | [Electronics Architecture](Documentation/ELECTRONICS_AND_CONTROL.md) · [Bill of Materials](Electronics/COMPONENTS.md) | Arduino analog-input map, PCA9685 output channels, components and electrical details still requiring verification |
+| **Electronics & wiring** | [Electronics Architecture](Documentation/ELECTRONICS_AND_CONTROL.md) · **[BOM & Procurement (part links)](Electronics/COMPONENTS.md)** | ELEGOO Mega 2560 R3, PCA9685, ANNIMOS / MG90S servos, 6 V power system, components and outstanding wiring checks |
 | **Firmware & controls** | **[Original Arduino Code](Firmware/Robotic_Arm_Porject_2.ino)** · [Control Documentation](Documentation/FIRMWARE_AND_CONTROLS.md) · [Code Review](Documentation/CODE_REVIEW.md) | Full working-project sketch, joystick-to-servo mapping, limit logic, PWM calculations and startup-behavior review |
 | **3D printing & assembly** | [Manufacturing & Assembly](Documentation/MANUFACTURING_AND_ASSEMBLY.md) · [Prototype Photos](Images/Final-Assembly/) | FDM design considerations, assembly sequence and authentic build imagery |
 | **Engineering iterations** | [Design Challenges & Improvements](Documentation/DESIGN_ITERATIONS.md) | Joystick remapping, alignment, printed-part revisions and startup-motion investigation |
@@ -94,7 +94,7 @@ flowchart LR
     MCU -->|I²C| PWM["PCA9685\n50 Hz PWM"]
     PWM -->|"CH 0–3"| SERVO["4 servo outputs"]
     SERVO --> ARM["Base · Shoulder · Elbow\nGeared gripper"]
-    PWR["Servo power supply\nratings TBD"] -.->|"Servo power: verify as-built wiring"| SERVO
+    PWR["SHNITPWR adapter\n6 V operator setting, 10 A rated"] -.->|"Servo power: verify as-built wiring"| SERVO
 ```
 
 *Functional architecture derived from the source code and project description. This is not a verified pin-level power/wiring schematic.*
@@ -114,7 +114,7 @@ The firmware commands **three arm joints plus the gripper**: base rotation, shou
 
 Other code constants: **PCA9685 at 50 Hz**, joystick center **512**, servo pulse endpoints **100–650 driver counts**, serial output **9600 baud**, and nominal loop delay **10 ms**. The last column is a software *increment per loop*, **not a measured angular velocity**. Servo type labels and software limits are from the sketch, not independently measured hardware capabilities.
 
-**Exact servo models, microcontroller board, power-supply rating, physical reach, payload, material type and true range of motion are not yet confirmed.** A structured [engineering information spreadsheet](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx) identifies the missing data without inventing values.
+**Hardware identified from purchase records:** ELEGOO Mega 2560 R3, PCA9685, ANNIMOS 180° / 270° product variants, MG90S gripper servo, and a SHNITPWR adapter selected to **6 V DC** (advertised **10 A max**). Printed parts used **PLA** on a **Bambu Lab P1S**. Exact servo variant codes, verified as-built wiring, measured voltage/current, reach, payload, print settings and true motion ranges are still pending. See **[BOM & Procurement](Electronics/COMPONENTS.md)** and the [engineering information spreadsheet](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx).
 
 ## Mechanical Design
 
@@ -160,10 +160,10 @@ Key control functions include `joystickToSpeed()`, `moveServo180()`, `moveServo2
 | **Joystick 2** | `A2` gripper, `A3` elbow | Original Arduino sketch |
 | **Servo driver** | PCA9685, channels **0 shoulder / 1 base / 2 elbow / 3 gripper** | Arduino channel definitions |
 | **Firmware libraries** | `Wire.h` + `Adafruit_PWMServoDriver.h` | Source-code includes |
-| **Four servo outputs** | Base, shoulder, elbow, gripper | Sketch; physical model numbers pending |
-| **Power** | Servo supply voltage/current and ground wiring | **Physical verification required** |
+| **Actuators** | ANNIMOS 270° base, 180° shoulder/elbow; MG90S gripper | Owner-provided purchase selections; exact part variants TBD |
+| **Power** | SHNITPWR adjustable supply set to **6 V**; advertised maximum **10 A** | Operator-reported setting; current and wiring **not measured/verified** |
 
-This represents the **software signal map**, not a complete circuit diagram. The exact Arduino model, servo datasheets and rated supply still need to be recorded.
+This is the **software signal map**, not a complete circuit diagram. The microcontroller and purchased servo family have been identified; exact servo datasheets, model variants, as-built connector wiring and load measurements still need verification.
 
 **Inspect in detail:** [Original firmware →](Firmware/Robotic_Arm_Porject_2.ino) · [Control logic and joystick mapping →](Documentation/FIRMWARE_AND_CONTROLS.md) · [Firmware review and startup analysis →](Documentation/CODE_REVIEW.md) · [Electronics wiring architecture →](Documentation/ELECTRONICS_AND_CONTROL.md) · [Component BOM →](Electronics/COMPONENTS.md).
 
@@ -197,7 +197,7 @@ flowchart LR
     E --> F["Joystick / motion checks"]
 ```
 
-Practical DfAM considerations included print orientation, supports, fastening features, hole fit, layer direction under load and access to enclosed hardware. The original slicer profiles have not yet been provided, so **filament type, layer height, wall count, infill and print times are not asserted**.
+Practical DfAM considerations included print orientation, supports, fastening features, hole fit, layer direction under load and access to enclosed hardware. **PLA** was the material used; the supplier is unknown. Original slicer profiles have not yet been provided, so **layer height, wall count, infill and print times are not asserted**. The assembly uses an M3 fastener assortment and separate sheet-metal screws for control-box electronics.
 
 **Read manufacturing details:** [Design for Printing & Assembly →](Documentation/MANUFACTURING_AND_ASSEMBLY.md) · [CAD source/export directories →](CAD/)
 
@@ -224,9 +224,9 @@ A professional engineering portfolio must distinguish **implemented design**, **
 | Custom printed arm and controller | **Built and photographed** | [Real prototype photos](Images/Final-Assembly/) |
 | Arduino joystick control code | **Uploaded and statically reviewed** | [Original sketch](Firmware/Robotic_Arm_Porject_2.ino) · [Code review](Documentation/CODE_REVIEW.md) |
 | Four PWM channel assignments and software angle clamps | **Verified from source** | [Firmware documentation](Documentation/FIRMWARE_AND_CONTROLS.md) |
-| Hardware board, specific servo models and servo power supply | **Identification / verification needed** | [Components list](Electronics/COMPONENTS.md) |
+| Hardware and procurement | **Main products identified; electrical ratings and variant details still need confirmation** | [BOM & Procurement](Electronics/COMPONENTS.md) |
 | Onshape model and assembly drawing | **Available** | [CAD Design Gallery](#cad-design-gallery) |
-| Filament, print settings and physical dimensions | **Data needed** | [Engineering information workbook](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx) |
+| PLA material / print process | **PLA and Bambu Lab P1S reported; slicer settings, brand and dimensions pending** | [Manufacturing report](Documentation/MANUFACTURING_AND_ASSEMBLY.md) |
 | Payload, repeatability, true joint limits and smooth-start behavior | **Not quantitatively validated** | [Test plan](Documentation/TESTING_AND_VALIDATION.md) |
 
 **Complete the project record:** Download the **[Engineering Information Checklist (Excel)](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx)** to provide verified models, dimensions, manufacturing profiles, electrical ratings and measurements. The matching [Project Facts](Documentation/PROJECT_FACTS.md) page explains what is already supported.
@@ -240,7 +240,7 @@ A professional engineering portfolio must distinguish **implemented design**, **
 ├── Firmware/
 │   └── Robotic_Arm_Porject_2.ino   ← original Arduino sketch
 ├── Electronics/
-│   ├── COMPONENTS.md               ← draft bill of materials
+│   ├── COMPONENTS.md               ← BOM, procurement links, and installed parts
 │   └── README.md
 ├── Images/
 │   └── Final-Assembly/             ← prototype photo gallery and image files
