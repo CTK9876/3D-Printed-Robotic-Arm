@@ -33,12 +33,21 @@
 
 All procurement links and component roles are recorded in [BOM & Procurement](../Electronics/COMPONENTS.md). **User-identified purchase models and reported settings must not be confused with independent hardware measurements.**
 
+## Mechanical specifications status
+
+- The project owner supplied CAD dimensions for the base, shoulder bracket, arm, forearm, and gripper.
+- L1 and L2 are calculated from the end-circle geometry. Using them as joint distances requires confirmation of the relevant servo-axis locations.
+- The maximum gripper opening (≈ 4 in / 101.6 mm) and upright height (≈ 20.5 in / 520.7 mm) are owner-reported physical estimates.
+
+[Mechanical specifications and calculations](MECHANICAL_DESIGN.md#mechanical-specifications) · [CAD Design Gallery](../README.md#cad-design-gallery)
+
 ## Still needs confirmation
 
 - [ ] Exact ANNIMOS servo variant codes, safe PWM pulse widths, torque and stall/rated current
 - [ ] Physical I²C wiring, actual supply voltage/current under load and verified as-built schematic
 - [ ] Physical joint axis count and usable rotation ranges
-- [ ] Overall dimensions, reach, total mass, gripper jaw opening
+- [ ] Shoulder servo axis height above the base underside and actual joint-center distances
+- [ ] As-built overall dimensions, maximum reach, total mass, and maximum gripper opening
 - [ ] PLA manufacturer and final slicer/print profiles
 - [ ] STEP and STL exports and the revision used for fabrication
 - [ ] Formal startup, joint travel, gripper and stability test results

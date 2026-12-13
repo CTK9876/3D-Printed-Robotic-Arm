@@ -38,7 +38,7 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 | **3D printing & assembly** | [Manufacturing & Assembly](Documentation/MANUFACTURING_AND_ASSEMBLY.md) · [Prototype Photos](Images/Final-Assembly/) | FDM design considerations, assembly sequence and authentic build imagery |
 | **Engineering iterations** | [Design Challenges & Improvements](Documentation/DESIGN_ITERATIONS.md) | Joystick remapping, alignment, printed-part revisions and startup-motion investigation |
 | **Testing & validation** | [Test Plan](Documentation/TESTING_AND_VALIDATION.md) · [Test Log (CSV)](Documentation/test-log.csv) | Test procedures, evidence requirements and recorded results (currently no published quantitative runs) |
-| **Project specifications** | [Verified & Pending Facts](Documentation/PROJECT_FACTS.md) · **[Engineering Checklist (Excel)](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx)** | Data verified from code vs. hardware dimensions, material, actuator models and measurements to be supplied |
+| **Project specifications** | [Verified & Pending Facts](Documentation/PROJECT_FACTS.md) · **[Engineering Checklist (Excel)](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx)** | Firmware facts, reported CAD dimensions, hardware and material details, and pending verification |
 | **Career presentation** | [Résumé & Interview Summary](Documentation/PORTFOLIO_SUMMARY.md) | Concise engineering experience bullets and interview discussion topics |
 
 > **For reviewers:** [See the real build photos](#3d-printed-robotic-arm) · [Inspect the original code](Firmware/Robotic_Arm_Porject_2.ino) · [Review the engineering challenges](#engineering-challenges-and-design-iterations) · [See outstanding verification work](#engineering-verification-status)
@@ -115,6 +115,21 @@ The firmware commands **three arm joints plus the gripper**: base rotation, shou
 Other code constants: **PCA9685 at 50 Hz**, joystick center **512**, servo pulse endpoints **100–650 driver counts**, serial output **9600 baud**, and nominal loop delay **10 ms**. The last column is a software *increment per loop*, **not a measured angular velocity**. Servo type labels and software limits are from the sketch, not independently measured hardware capabilities.
 
 **Hardware identified from purchase records:** ELEGOO Mega 2560 R3, PCA9685, ANNIMOS 180° / 270° product variants, MG90S gripper servo, and a SHNITPWR adapter selected to **6 V DC** (advertised **10 A max**). Printed parts used **PLA** on a **Bambu Lab P1S**. Exact servo variant codes, verified as-built wiring, measured voltage/current, reach, payload, print settings and true motion ranges are still pending. See **[BOM & Procurement](Electronics/COMPONENTS.md)** and the [engineering information spreadsheet](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx).
+
+### Mechanical specifications
+
+| Dimension | Inches | Millimeters | Basis |
+| --- | ---: | ---: | --- |
+| Base diameter | 7.5 | 190.50 | Owner-reported CAD |
+| Total base height | 2.8 | 71.12 | Owner-reported CAD |
+| Arm overall length, outside end to outside end | 9.175 | 233.05 | Owner-reported CAD |
+| Forearm overall length, outside end to outside end | 7.1 | 180.34 | Owner-reported CAD |
+| Maximum gripper opening | ≈ 4 | ≈ 101.6 | Physical estimate |
+| Overall height in upright posture | ≈ 20.5 | ≈ 520.7 | Physical estimate |
+
+The calculated end-circle center spacings are 7.0 in (177.8 mm) for the arm (L1) and 5.5 in (139.7 mm) for the forearm (L2). Using them as joint distances requires confirming the assumed end geometry and servo-axis locations. Maximum reach remains unverified.
+
+[Full dimensions and calculations](Documentation/MECHANICAL_DESIGN.md#mechanical-specifications) · [Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Assembly drawing](CAD/Drawings/RA-ASM-001.jpg)
 
 ## Mechanical Design
 
@@ -226,7 +241,7 @@ A professional engineering portfolio must distinguish **implemented design**, **
 | Four PWM channel assignments and software angle clamps | **Verified from source** | [Firmware documentation](Documentation/FIRMWARE_AND_CONTROLS.md) |
 | Hardware and procurement | **Main products identified; electrical ratings and variant details still need confirmation** | [BOM & Procurement](Electronics/COMPONENTS.md) |
 | Onshape model and assembly drawing | **Available** | [CAD Design Gallery](#cad-design-gallery) |
-| PLA material / print process | **PLA and Bambu Lab P1S reported; slicer settings, brand and dimensions pending** | [Manufacturing report](Documentation/MANUFACTURING_AND_ASSEMBLY.md) |
+| PLA material / print process | **PLA and Bambu Lab P1S reported; slicer settings and material brand pending** | [Manufacturing report](Documentation/MANUFACTURING_AND_ASSEMBLY.md) |
 | Payload, repeatability, true joint limits and smooth-start behavior | **Not quantitatively validated** | [Test plan](Documentation/TESTING_AND_VALIDATION.md) |
 
 **Complete the project record:** Download the **[Engineering Information Checklist (Excel)](Documentation/Robotic_Arm_Engineering_Information_Checklist.xlsx)** to provide verified models, dimensions, manufacturing profiles, electrical ratings and measurements. The matching [Project Facts](Documentation/PROJECT_FACTS.md) page explains what is already supported.
