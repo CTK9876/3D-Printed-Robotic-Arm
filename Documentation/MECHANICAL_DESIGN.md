@@ -23,6 +23,50 @@ The [CAD Design Gallery](../README.md#cad-design-gallery) includes two assembly 
 | Spacers / standoffs | Establish assembly spacing | Correct hole alignment and fastener length |
 | Controller box + lid | Encloses user controls/electronics | Joystick clearance, standoffs, service access |
 
+## Mechanical specifications
+
+### Owner-reported CAD dimensions
+
+| Dimension | Inches | Millimeters |
+| --- | ---: | ---: |
+| Base diameter | 7.5 | 190.50 |
+| Lower base height | 2.3 | 58.42 |
+| Upper base height | 0.5 | 12.70 |
+| Total base height | 2.8 | 71.12 |
+| Shoulder bracket thickness / separation | 0.25 | 6.35 |
+| Arm overall length, outside end to outside end | 9.175 | 233.05 |
+| Arm shoulder-end circle diameter | 1.6 | 40.64 |
+| Arm opposite-end circle diameter (forearm connection) | 2.75 | 69.85 |
+| Forearm overall length, outside end to outside end | 7.1 | 180.34 |
+| Forearm arm-connection circle diameter | 1.7 | 43.18 |
+| Forearm gripper-end circle diameter | 1.5 | 38.10 |
+| Forearm gripper-end circle center to outer face of gripper mount | 1.83 | 46.48 |
+| Gripper finger thickness | 0.2 | 5.08 |
+
+The height of the shoulder servo axis above the underside of the base still needs verification. The 0.25 in value describes the bracket thickness / separation.
+
+### Conditional geometry calculations
+
+For each link, subtract half of each end-circle diameter from the outside-to-outside length. This assumes the circle centers lie on the longitudinal measurement line and the symmetric circular ends define the two outermost points along that line.
+
+| Candidate joint spacing | Calculation (in) | Millimeters |
+| --- | --- | ---: |
+| L1, shoulder to elbow | 9.175 − (1.6 + 2.75) / 2 = 7.0 | 177.8 |
+| L2, elbow to gripper connection | 7.1 − (1.7 + 1.5) / 2 = 5.5 | 139.7 |
+
+Both values are calculated circle-center spacings. Their use as joint distances also depends on the actual servo axes passing through the corresponding circle centers. Both joint distances still need direct measurement or verification in the assembly.
+
+If L1, L2, and the mount extension are collinear in a straightened pose, their sum gives a geometric estimate of 14.33 in (363.98 mm) from the assumed shoulder center to the outer face of the gripper mount. The 16.275 in sum of the arm and forearm outside-to-outside lengths describes only the two standalone part dimensions. Maximum reach remains unverified.
+
+### Owner-reported physical estimates
+
+| Dimension | Inches | Millimeters |
+| --- | ---: | ---: |
+| Maximum gripper opening | ≈ 4 | ≈ 101.6 |
+| Overall height in upright posture | ≈ 20.5 | ≈ 520.7 |
+
+[Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Assembly drawing RA-ASM-001](../CAD/Drawings/RA-ASM-001.jpg)
+
 ## Mechanical engineering choices
 
 ### Modularity and assembly
