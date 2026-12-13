@@ -25,7 +25,21 @@ Review each part for:
 - Orientation of layers at stressed bracket features.
 - Print quality around mating or sliding surfaces.
 
-**Print profile data** (temperature, nozzle size, layer height, walls, infill, supports and brand of PLA filament) has not yet been supplied. The material family (**PLA**) is known, but the remaining parameters must come from actual slicer files or project notes.
+### Forearm and base print settings
+
+The forearm build plate settings are documented in the Bambu Studio sliced export `forearm.gcode.3mf`. The base is assumed to have used the same profile based on the project owner's recollection. The base CAD export, `bot-base.3mf`, contains model geometry and provides no slicer settings to verify that assumption.
+
+| Setting | Forearm build plate profile, also assumed for the base |
+| --- | --- |
+| Printer and nozzle | Bambu Lab P1S, 0.4 mm nozzle |
+| Filament profile | Generic PLA |
+| Build plate | Textured PEI |
+| Layer height | 0.16 mm, with a 0.20 mm first layer |
+| Walls | 5 wall loops |
+| Top and bottom layers | 6 each |
+| Infill | 30% gyroid |
+| Supports | Disabled |
+| Nozzle and bed temperatures | 220 °C nozzle, 55 °C bed |
 
 ## Assembly sequence (high level)
 
@@ -55,7 +69,7 @@ The project included evaluation of arm plates, shoulder U-bracket, spacers, grip
 ## Items to add
 
 - Printer/slicer profile screenshots (per part when settings differ).
-- PLA brand, print times and material usage (if recorded).
+- PLA manufacturer (if known).
 - Fastener sizes and physical assembly drawing.
 - Photos from assembly and fit checks.
 
