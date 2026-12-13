@@ -41,8 +41,6 @@ The forearm build plate settings are documented in the Bambu Studio sliced expor
 | Supports | Disabled |
 | Nozzle and bed temperatures | 220 °C nozzle, 55 °C bed |
 
-Bambu Studio estimated **2 h 41 min 5 s** and **67.49 g (22.63 m)** of black PLA for the entire forearm build plate, including the other parts on that plate. Print time and filament usage for the base are unavailable. The filament manufacturer and actual print duration remain unverified.
-
 ## Assembly sequence (high level)
 
 1. Inspect printed parts for defects, holes, and fit.
@@ -71,7 +69,7 @@ The project included evaluation of arm plates, shoulder U-bracket, spacers, grip
 ## Items to add
 
 - Printer/slicer profile screenshots (per part when settings differ).
-- PLA brand, actual print times, and material usage for the remaining parts (if recorded).
+- PLA manufacturer (if known).
 - Fastener sizes and physical assembly drawing.
 - Photos from assembly and fit checks.
 
