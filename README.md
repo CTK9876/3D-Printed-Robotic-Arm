@@ -28,7 +28,7 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 
 ## Documentation & Project Resources
 
-**Start here:** This README is the project overview. Each link below opens a technical document, original source file, or engineering record **directly in GitHub**. The key design decisions and source-derived specifications are also summarized on this page, so a reviewer can understand the build without opening every file.
+**Start here:** This README is the project overview. Each link below opens a technical document, original source file, or engineering record **directly in GitHub**. The key design decisions and source-derived specifications are also summarized on this page.
 
 | Discipline | Open technical resource | What you will find |
 | :--- | :--- | :--- |
