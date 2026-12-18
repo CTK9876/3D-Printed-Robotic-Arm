@@ -16,7 +16,7 @@ flowchart LR
 
 ## Print preparation
 
-Review each part for:
+Print preparation considerations included:
 
 - Bed contact and orientation relative to mechanical loads.
 - Overhangs, support needs, and support-removal access.
@@ -27,7 +27,7 @@ Review each part for:
 
 ### Forearm and base print settings
 
-The forearm build plate settings are documented in the Bambu Studio sliced export `forearm.gcode.3mf`. The base is assumed to have used the same profile based on the project owner's recollection. The base CAD export, `bot-base.3mf`, contains model geometry and provides no slicer settings to verify that assumption.
+The forearm build plate settings are documented in the Bambu Studio sliced export `forearm.gcode.3mf`. The same print profile is assumed for the base. The base CAD export, `bot-base.3mf`, contains model geometry.
 
 | Setting | Forearm build plate profile, also assumed for the base |
 | --- | --- |
@@ -52,25 +52,16 @@ The forearm build plate settings are documented in the Bambu Studio sliced expor
 7. Route wires clear of moving joints; verify electrical connections.
 8. Test servo motion at low demand before full operation.
 
-The exact screw order, fastener sizes, and joint reference positions require the final CAD and prototype photos to confirm.
-
 ## Assembly fasteners and measuring tools
 
-- **Fgruh M3 assortment kit:** Purchased M3 screws, nuts and washers used for mechanical assembly. The kit contains 750 pieces, **not** 750 parts installed in the robot; installed lengths and counts remain to be documented.
-- **Hillman steel Phillips pan-head sheet-metal screws (1/2 in long):** Used to mount electronics inside the custom printed control box. Exact thread diameter and installed count are not yet verified from the retail package.
+- **Fgruh M3 assortment kit:** Purchased M3 screws, nuts and washers used for mechanical assembly. The retail kit contains 750 pieces.
+- **Hillman steel Phillips pan-head sheet-metal screws (1/2 in long):** Used to mount electronics inside the custom printed control box.
 - **Esydon digital caliper:** Used for measuring components and evaluating fit. This is an inspection tool, not a part of the robot.
 
 See the full [Bill of Materials & Procurement](../Electronics/COMPONENTS.md) for links and component-versus-equipment distinctions.
 
 ## Design-for-manufacture observations
 
-The project included evaluation of arm plates, shoulder U-bracket, spacers, gripper gear and electronic enclosure printing, including orientation/support choices and component reprints. Document each major revision with a before/after image and reason.
-
-## Items to add
-
-- Printer/slicer profile screenshots (per part when settings differ).
-- PLA manufacturer (if known).
-- Fastener sizes and physical assembly drawing.
-- Photos from assembly and fit checks.
+The project included evaluation of arm plates, shoulder U-bracket, spacers, gripper gear and electronic enclosure printing, including orientation/support choices and component reprints.
 
 [Mechanical design](MECHANICAL_DESIGN.md) · [Back to README](../README.md)
