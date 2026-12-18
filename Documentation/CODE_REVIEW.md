@@ -46,7 +46,7 @@ Because each initial variable equals the matching hard-coded `startAngle`, these
 
 The sketch also waits about 2.5 seconds after initializing PWM before issuing these first setpoints. A delay before a position command is **not** the same as a ramp to that position.
 
-## PWM pulse range: calibration before use
+## PWM pulse range
 
 The sketch maps 0–180° or 0–270° into a common **100–650 PCA9685-count range**, with a 50 Hz PWM frequency.
 
@@ -57,10 +57,10 @@ Nominal 50 Hz period ≈ 20,000 μs and one PCA9685 count ≈ 20,000 / 4096 ≈ 
 | `SERVOMIN` | 100 | 488 μs |
 | `SERVOMAX` | 650 | 3174 μs |
 
-This span may lie outside the rated safe PWM pulse widths of some servo models. It must be checked with the specific actuator datasheets and then calibrated to avoid stall, excess current and mechanical hard-stop contact. No adjustment was made to the published original sketch.
+The table shows the pulse widths implied by the published sketch.
 
 ## Software angle limits vs. mechanical limits
 
-`constrain()` protects **commanded angles** in software but cannot prove that a joint is physically free of interference. Verify the real travel range, servo horn orientation and gripper gear travel under no load.
+`constrain()` applies software limits to commanded angles. Physical travel depends on the assembled joint geometry.
 
 **Status:** Reviewed statically from source; compiling, flashing and hardware testing were not performed as part of this publication.

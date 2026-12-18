@@ -2,7 +2,7 @@
 
 ## System overview
 
-Four analog channels from two joystick modules are read by an **ELEGOO Mega 2560 R3**. I²C control is sent to a PCA9685 PWM board, which generates command pulses on channels 0–3 for four servos (three arm axes and the gripper).
+Four analog channels from two joystick modules are read by an **ELEGOO Mega 2560 R3**. The Arduino sends servo commands to the PCA9685 over I²C. The PCA9685 generates PWM signals on channels 0–3 for three arm axes and the gripper.
 
 ```mermaid
 flowchart TD
@@ -16,7 +16,7 @@ flowchart TD
     SUPPLY["SHNITPWR adapter\n6 V setting, 10 A max advertised"] -.-> PWM
 ```
 
-**Warning:** This is a firmware-derived *functional* diagram, **not** a verified electrical schematic or permission to wire untested hardware.
+This functional diagram shows the signal path described by the firmware.
 
 ## Pin map confirmed by the code
 
@@ -41,8 +41,4 @@ PCA9685 servo channels: **0 shoulder, 1 base, 2 elbow, 3 gripper**. The source u
 | Servo supply | SHNITPWR adjustable adapter, set to **6 V DC** | Advertised maximum **10 A / 120 W** |
 | Distribution | JAMHER terminal block, DC barrel jack and signal jumper wires | Power and signal interconnects |
 
-The driver and servos are **not proven safe** merely because the adapter is set to 6 V; confirm servo manufacturer voltage and pulse-width specifications before further operation. Distinguish rated supply capacity from measured draw.
-
-**Servo power note:** A hobby-servo supply must support expected peak current. Never assume a microcontroller's logic pin or USB connection is suitable for powering all servos.
-
-See the [BOM with purchasing links](../Electronics/COMPONENTS.md) and [engineering checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx).
+[Bill of materials and purchase links](../Electronics/COMPONENTS.md)

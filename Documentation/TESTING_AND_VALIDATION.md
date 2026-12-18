@@ -29,6 +29,6 @@ Never substitute source-code angles for measured joint travel. A 270° servo lab
 
 ## Data collection
 
-Use [`test-log.csv`](test-log.csv) for dated results and the [Engineering Information Checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx) for measurements, verification of hardware specifications and printing settings.
+The [test log](test-log.csv) records dated test results.
 
 Every claimed metric in the public résumé should have a test method, measurement and associated evidence (photo/video, log or CAD model).

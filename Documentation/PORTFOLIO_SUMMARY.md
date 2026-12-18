@@ -20,7 +20,6 @@ Developed a custom-designed joystick-controlled robotic arm, integrating Onshape
 - [Control mappings and source review](CODE_REVIEW.md)
 - [Mechanical design and assembly documentation](MECHANICAL_DESIGN.md)
 - [CAD assembly views and drawing](../README.md#cad-design-gallery)
-- [Build/test records and verification checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx)
 
 ### Suggested interview narrative
 
