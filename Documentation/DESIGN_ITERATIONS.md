@@ -10,11 +10,13 @@ These notes describe the design and control issues encountered during prototypin
 
 **Investigation:** The joystick-to-servo mapping and direction signs were reviewed.
 
-## 2 — Rapid startup repositioning
+## 2 — Startup collision and gripper damage
 
-**Observation:** On power-up, the servos moved quickly toward initial commanded positions, disturbing stability.
+During one of the first power-ups after assembly, the arm moved abruptly, lost stability, and struck nearby objects. The collision broke one of the two gripper fingers.
 
-**Investigation:** The firmware issues a single initial setpoint to each servo. See the [startup analysis](CODE_REVIEW.md).
+The assembled prototype now has a single moving gripper finger. The [gripper close-up](../Images/Final-Assembly/gripper-detail.webp) shows this configuration.
+
+The firmware issues a single initial setpoint to each servo at startup. See the [startup analysis](CODE_REVIEW.md).
 
 ## 3 — Servo placement and shaft location
 
