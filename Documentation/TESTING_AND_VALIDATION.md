@@ -22,9 +22,3 @@ These checks were performed during the build. **Done** indicates that a check wa
 - On power-up, rapid initial servo motion was reported to disturb balance; code requires correction/validation before claiming smooth startup.
 - Servo shaft alignment and printed bracket fitting were design concerns.
 - Part orientation, support selection and reprints were considered during FDM fabrication.
-
-## Data collection
-
-The [test log](test-log.csv) records dated test results.
-
-Every claimed metric in the public résumé should have a test method, measurement and associated evidence (photo/video, log or CAD model).
