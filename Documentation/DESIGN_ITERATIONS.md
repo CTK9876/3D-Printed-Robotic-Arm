@@ -30,4 +30,10 @@ The firmware issues a single initial setpoint to each servo at startup. See the 
 
 **Design lesson:** Part orientation and printer constraints affect assembly quality and repeatability; iterative fabrication is part of the engineering process.
 
+## 5 — Servo cable clearance
+
+Large rotations can bring the servo cables into the arm's path and restrict movement. The prototype's starting orientation and cable placement affect how far the arm can rotate before the cables interfere.
+
+A wireless controller is an option for a later prototype. It could remove the controller tether, while the servo cables on the arm would still need clearance at the moving joints.
+
 [Back to README](../README.md)
