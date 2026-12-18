@@ -56,7 +56,6 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 - [Manufacturing](#manufacturing)
 - [Project Evidence](#project-evidence)
 - [Repository Structure](#repository-structure)
-- [Getting Started and Safety](#getting-started-and-safety)
 
 ## Project Highlights
 
@@ -165,7 +164,7 @@ The sketch labels joystick 1 as the right stick and joystick 2 as the left stick
 
 Key control functions include `joystickToSpeed()`, `moveServo180()`, `moveServo270()`, `slowMove180()` and `slowMove270()`.
 
-**Important technical finding:** `setup()` calls `slowMove...()` with equal start and end angles for each axis. As currently written, those calls send only one commanded starting position per servo; they do **not** guarantee gradual travel from the servo's actual power-on position. Similarly, the configured 100–650 PCA9685-count span at 50 Hz corresponds approximately to **488–3174 μs**; its suitability must be checked against the actual servo models before calibration changes or further testing.
+**Important technical finding:** `setup()` calls `slowMove...()` with equal start and end angles for each axis. As currently written, those calls send only one commanded starting position per servo; they do **not** guarantee gradual travel from the servo's actual power-on position. Similarly, the configured 100–650 PCA9685-count span at 50 Hz corresponds approximately to **488–3174 μs**.
 
 ### Controller I/O and component summary
 
@@ -244,19 +243,9 @@ Practical DfAM considerations included print orientation, supports, fastening fe
 │   ├── TESTING_AND_VALIDATION.md
 │   ├── PROJECT_FACTS.md
 │   ├── PORTFOLIO_SUMMARY.md
-│   ├── Robotic_Arm_Engineering_Information_Checklist.xlsx
 │   └── test-log.csv
 └── .gitignore
 ```
-
-## Getting Started and Safety
-
-1. Review the [original sketch](Firmware/Robotic_Arm_Porject_2.ino) and [documented control mapping](Documentation/FIRMWARE_AND_CONTROLS.md).
-2. Install the **Adafruit PWM Servo Driver** library through Arduino IDE Library Manager (the sketch also uses `Wire.h`).
-3. **Before powering the prototype**, verify the actual board, PCA9685 connections, ground arrangement, servo power capacity and the rated PWM pulse range for each servo. Do not assume the sketch's 100–650 count range is safe for every motor.
-4. Keep the arm clear of people/obstacles and test unloaded at reduced demand. Validate servo direction and joint limits before attempting full travel.
-
-This project documents an independently developed educational prototype.
 
 ---
 
