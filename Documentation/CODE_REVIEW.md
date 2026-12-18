@@ -46,8 +46,6 @@ Because each initial variable equals the matching hard-coded `startAngle`, these
 
 The sketch also waits about 2.5 seconds after initializing PWM before issuing these first setpoints. A delay before a position command is **not** the same as a ramp to that position.
 
-**Recommended change, subject to physical calibration:** Implement tested progressive movement from a known safe reference or an appropriate power-up/homing strategy. Avoid assuming the servo can report its true mechanical position — standard hobby servos usually cannot.
-
 ## PWM pulse range: calibration before use
 
 The sketch maps 0–180° or 0–270° into a common **100–650 PCA9685-count range**, with a 50 Hz PWM frequency.
@@ -64,15 +62,5 @@ This span may lie outside the rated safe PWM pulse widths of some servo models. 
 ## Software angle limits vs. mechanical limits
 
 `constrain()` protects **commanded angles** in software but cannot prove that a joint is physically free of interference. Verify the real travel range, servo horn orientation and gripper gear travel under no load.
-
-## Items to improve after verification
-
-1. Confirm board model, PWM board address, servo hardware and actual power topology.
-2. Identify which physical joystick controls each axis and its desired direction.
-3. Calibrate joystick center per axis if drift occurs, and consider noise filtering.
-4. Calibrate pulse endpoints **per servo** (especially different 180° vs 270° models).
-5. Implement and physically validate safe startup behavior.
-6. Consider non-blocking motion timing instead of relying on a fixed `delay(10)`.
-7. Record physical angular ranges, payload observations and power behavior with dated tests.
 
 **Status:** Reviewed statically from source; compiling, flashing and hardware testing were not performed as part of this publication.
