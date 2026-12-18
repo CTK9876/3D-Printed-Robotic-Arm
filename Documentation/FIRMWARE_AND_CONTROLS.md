@@ -26,7 +26,7 @@ The firmware calls `analogRead()` four times each loop, then updates the four se
 | `joy2X` | A2 | Gripper | + | 50 | 5° |
 | `joy2Y` | A3 | Elbow | − | 70 | 3° |
 
-The comments in the sketch associate joystick 1 with the right stick and joystick 2 with the left, but the actual physical mapping and signs need confirmation by testing.
+The comments in the sketch associate joystick 1 with the right stick and joystick 2 with the left.
 
 ## Hardware and software commands
 
@@ -41,17 +41,8 @@ The code uses `SERVOMIN=100`, `SERVOMAX=650`, a 50 Hz PWM frequency, joystick ce
 
 ## Startup and safety
 
-`setup()` delays 500 ms and then 2000 ms before commanding the servos. The installed `slowMove` function calls use the same initial and target positions, so they produce only a single commanded setpoint and do **not** confirm a slow physical motion. Resolve this only after calibrating the actual servo models and verifying the mechanical assembly.
+`setup()` delays 500 ms and then 2000 ms before commanding the servos. The installed `slowMove` function calls use the same initial and target positions, so they produce only a single commanded setpoint and do **not** confirm a slow physical motion.
 
 At 50 Hz, the 100–650 driver-count window corresponds to approximately 488–3174 microseconds. These are **code-derived pulse widths, not verified safe actuator endpoints**. Calibrate using part-specific datasheets and unloaded tests.
-
-## Validation checklist
-
-- [ ] Confirm actual installed microcontroller board and library version.
-- [ ] Verify joystick 1 and 2 positions physically and test all directions.
-- [ ] Verify servo type, powered supply and per-servo PWM pulse limits.
-- [ ] Confirm physical joint clearances across the intended motion.
-- [ ] Observe repeated startup and document the actual motion.
-- [ ] Test gripper open/close without loading the gears.
 
 See [code review](CODE_REVIEW.md), [testing plan](TESTING_AND_VALIDATION.md), and [engineering checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx).
