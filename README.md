@@ -37,7 +37,7 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 | **Firmware & controls** | **[Original Arduino Code](Firmware/Robotic_Arm_Porject_2.ino)** · [Control Documentation](Documentation/FIRMWARE_AND_CONTROLS.md) · [Code Review](Documentation/CODE_REVIEW.md) | Full working-project sketch, joystick-to-servo mapping, limit logic, PWM calculations and startup-behavior review |
 | **3D printing & assembly** | [Manufacturing & Assembly](Documentation/MANUFACTURING_AND_ASSEMBLY.md) · [Prototype Photos](Images/Final-Assembly/) | FDM design considerations, assembly sequence and authentic build imagery |
 | **Engineering iterations** | [Design Challenges & Improvements](Documentation/DESIGN_ITERATIONS.md) | Joystick remapping, alignment, printed-part revisions and startup-motion investigation |
-| **Testing & validation** | [Test Plan](Documentation/TESTING_AND_VALIDATION.md) · [Test Log (CSV)](Documentation/test-log.csv) | Prototype observations and test procedures |
+| **Testing & validation** | [Testing & Validation](Documentation/TESTING_AND_VALIDATION.md) | Prototype checks and observations |
 | **Project specifications** | [Project Facts](Documentation/PROJECT_FACTS.md) | Firmware facts, CAD dimensions, hardware and materials |
 | **Career presentation** | [Résumé & Interview Summary](Documentation/PORTFOLIO_SUMMARY.md) | Concise engineering experience bullets and interview discussion topics |
 
@@ -242,8 +242,7 @@ Practical DfAM considerations included print orientation, supports, fastening fe
 │   ├── DESIGN_ITERATIONS.md
 │   ├── TESTING_AND_VALIDATION.md
 │   ├── PROJECT_FACTS.md
-│   ├── PORTFOLIO_SUMMARY.md
-│   └── test-log.csv
+│   └── PORTFOLIO_SUMMARY.md
 └── .gitignore
 ```
 
