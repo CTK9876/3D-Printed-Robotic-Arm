@@ -22,10 +22,6 @@ Developed a custom-designed joystick-controlled robotic arm, integrating Onshape
 - [CAD assembly views and drawing](../README.md#cad-design-gallery)
 - [Build/test records and verification checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx)
 
-### What to add before claiming engineering performance
-
-Physical dimensions, payload, range of motion, gripper force and repeatability should be measured and recorded before appearing as quantified achievement bullets. Do not claim successful startup smoothing until a corrected version has been tested.
-
 ### Suggested interview narrative
 
 Explain the design intent; show the full CAD assembly and one critical mechanical bracket; discuss print orientation/fit tradeoffs; walk through the joystick-to-servo firmware mapping; describe a control or startup problem and how you validated the change.

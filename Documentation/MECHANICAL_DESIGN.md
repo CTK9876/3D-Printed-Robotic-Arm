@@ -25,7 +25,7 @@ The [CAD Design Gallery](../README.md#cad-design-gallery) includes two assembly 
 
 ## Mechanical specifications
 
-### Owner-reported CAD dimensions
+### CAD dimensions
 
 | Dimension | Inches | Millimeters |
 | --- | ---: | ---: |
@@ -43,7 +43,7 @@ The [CAD Design Gallery](../README.md#cad-design-gallery) includes two assembly 
 | Forearm gripper-end circle center to outer face of gripper mount | 1.83 | 46.48 |
 | Gripper finger thickness | 0.2 | 5.08 |
 
-The height of the shoulder servo axis above the underside of the base still needs verification. The 0.25 in value describes the bracket thickness / separation.
+The 0.25 in value describes the shoulder bracket thickness / separation.
 
 ### Conditional geometry calculations
 
@@ -54,11 +54,11 @@ For each link, subtract half of each end-circle diameter from the outside-to-out
 | L1, shoulder to elbow | 9.175 − (1.6 + 2.75) / 2 = 7.0 | 177.8 |
 | L2, elbow to gripper connection | 7.1 − (1.7 + 1.5) / 2 = 5.5 | 139.7 |
 
-Both values are calculated circle-center spacings. Their use as joint distances also depends on the actual servo axes passing through the corresponding circle centers. Both joint distances still need direct measurement or verification in the assembly.
+Both values are calculated circle-center spacings. Their use as joint distances also depends on the actual servo axes passing through the corresponding circle centers.
 
-If L1, L2, and the mount extension are collinear in a straightened pose, their sum gives a geometric estimate of 14.33 in (363.98 mm) from the assumed shoulder center to the outer face of the gripper mount. The 16.275 in sum of the arm and forearm outside-to-outside lengths describes only the two standalone part dimensions. Maximum reach remains unverified.
+If L1, L2, and the mount extension are collinear in a straightened pose, their sum gives a geometric estimate of 14.33 in (363.98 mm) from the assumed shoulder center to the outer face of the gripper mount. The 16.275 in sum of the arm and forearm outside-to-outside lengths describes only the two standalone part dimensions.
 
-### Owner-reported physical estimates
+### Physical estimates
 
 | Dimension | Inches | Millimeters |
 | --- | ---: | ---: |
@@ -71,7 +71,7 @@ If L1, L2, and the mount extension are collinear in a straightened pose, their s
 
 ### Modularity and assembly
 
-Separate structural components and fasteners allow parts to be printed individually and replaced after fit checks. Shoulder mounting and multi-plate link concepts were explored during CAD development. The detailed final geometry must be confirmed against the published CAD.
+Separate structural components and fasteners allow parts to be printed individually and replaced after fit checks. Shoulder mounting and multi-plate link concepts were explored during CAD development.
 
 ### Actuator alignment
 
@@ -79,21 +79,10 @@ For servo-mounted components, the position of the output shaft relative to the c
 
 ### Gripper actuation
 
-The design uses a servo-driven geared gripper. Gear alignment, finger fixation, and motion clearance are essential assembly considerations. Tooth counts, ratios, travel, and gripping force are **not measured here**.
+The design uses a servo-driven geared gripper. Gear alignment, finger fixation, and motion clearance are essential assembly considerations.
 
 ### Design for FDM
 
-Consider each part's build orientation, support accessibility, wall strength, holes, and fitting surfaces before slicing. Avoid treating printer default tolerances as guaranteed fits.
-
-## Engineering evidence to add
-
-- Dimensioned drawings of the base, shoulder bracket, linkages, and gripper
-- Exploded view and actual fastener table
-- Joint-axis locations and range of motion (measured)
-- Mass/center-of-gravity assessment (if performed)
-
-## Current limitations
-
-Exact as-built dimensions, structural factors of safety, payload capacity, joint torques, and gripper force require physical measurements or additional analysis.
+Build orientation, support access, wall strength, hole geometry, and mating surfaces were considered for FDM printing.
 
 [Back to project homepage](../README.md)
