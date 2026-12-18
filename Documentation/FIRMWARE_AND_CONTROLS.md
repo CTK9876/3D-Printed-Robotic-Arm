@@ -39,10 +39,10 @@ The comments in the sketch associate joystick 1 with the right stick and joystic
 
 The code uses `SERVOMIN=100`, `SERVOMAX=650`, a 50 Hz PWM frequency, joystick center 512, and serial output at 9600 baud.
 
-## Startup and safety
+## Startup and PWM
 
 `setup()` delays 500 ms and then 2000 ms before commanding the servos. The installed `slowMove` function calls use the same initial and target positions, so they produce only a single commanded setpoint and do **not** confirm a slow physical motion.
 
-At 50 Hz, the 100–650 driver-count window corresponds to approximately 488–3174 microseconds. These are **code-derived pulse widths, not verified safe actuator endpoints**. Calibrate using part-specific datasheets and unloaded tests.
+At 50 Hz, the 100–650 driver-count window corresponds to approximately 488–3174 microseconds. The pulse widths are derived from the firmware settings.
 
-See [code review](CODE_REVIEW.md), [testing plan](TESTING_AND_VALIDATION.md), and [engineering checklist](Robotic_Arm_Engineering_Information_Checklist.xlsx).
+[Code review](CODE_REVIEW.md) · [Test plan](TESTING_AND_VALIDATION.md)
