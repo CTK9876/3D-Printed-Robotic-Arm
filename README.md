@@ -6,7 +6,9 @@
 
 **Onshape** &nbsp;•&nbsp; **FDM 3D Printing** &nbsp;•&nbsp; **Arduino / C++** &nbsp;•&nbsp; **Servo Control**
 
-A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechanical structures, servo-driven joints, a gear-driven gripper, and embedded electronics.
+For my first robotics project, I designed and built a 3D-printed robotic arm in Onshape and wrote Arduino/C++ firmware for a separate dual-joystick controller. The prototype integrates servo-driven joints, a geared gripper, and embedded electronics.
+
+[Prototype photos](Images/Final-Assembly/) · [Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Arduino sketch](Firmware/Robotic_Arm_Porject_2.ino)
 
 <img src="Images/Final-Assembly/main-view.webp" alt="Assembled 3D-printed robotic arm with its separate joystick controller in the foreground" width="480" />
 
@@ -39,7 +41,7 @@ A custom-designed, joystick-controlled robotic arm integrating 3D-printed mechan
 | **Engineering iterations** | [Design Challenges & Improvements](Documentation/DESIGN_ITERATIONS.md) | Joystick remapping, alignment, printed-part revisions and startup-motion investigation |
 | **Testing & validation** | [Testing & Validation](Documentation/TESTING_AND_VALIDATION.md) | Prototype checks and observations |
 | **Project specifications** | [Project Facts](Documentation/PROJECT_FACTS.md) | Firmware facts, CAD dimensions, hardware and materials |
-| **Career presentation** | [Résumé & Interview Summary](Documentation/PORTFOLIO_SUMMARY.md) | Concise engineering experience bullets and interview discussion topics |
+| **Career presentation** | [Resume & Interview Summary](Documentation/PORTFOLIO_SUMMARY.md) | Concise engineering experience bullets and interview discussion topics |
 
 > **For reviewers:** [See the real build photos](#3d-printed-robotic-arm) · [Inspect the original code](Firmware/Robotic_Arm_Porject_2.ino) · [Review the engineering challenges](#engineering-challenges-and-design-iterations) · [See project evidence](#project-evidence)
 
@@ -148,7 +150,7 @@ The printed design consists of a rotational base and shoulder support, connected
 
 **Servo shaft alignment.** The servos must be positioned so their output shafts align with the intended joint axes while their bodies remain accessible for fastening. This was a recurring consideration when designing brackets and link attachment points.
 
-**Geared gripper.** The gripper uses geared motion to open and close its fingers. Relevant design considerations include tooth meshing, finger mounting, servo-to-gear interface, and collision-free opening travel.
+**Geared gripper.** The original design uses geared motion to open and close two fingers. Relevant design considerations include tooth meshing, finger mounting, servo-to-gear interface, and collision-free opening travel. The photographed prototype has one moving finger after an early startup collision broke the other.
 
 **Controller housing.** A separate printed enclosure contains the dual-joystick interface; lid fit, mounting standoffs and accessible wiring were considered in the prototype.
 
