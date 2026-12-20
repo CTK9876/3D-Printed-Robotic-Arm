@@ -37,7 +37,7 @@ All procurement links and component roles are recorded in [BOM & Procurement](..
 
 - CAD dimensions cover the base, shoulder bracket, arm, forearm, and gripper.
 - L1 and L2 are calculated from the end-circle geometry. They represent joint distances only if the servo axes pass through the corresponding end-circle centers.
-- The maximum gripper opening (≈ 4 in / 101.6 mm) and upright height (≈ 20.5 in / 520.7 mm) are physical estimates.
+- The maximum opening of the two-finger gripper (≈ 4 in / 101.6 mm) and upright height (≈ 20.5 in / 520.7 mm) are physical estimates.
 
 [Mechanical specifications and calculations](MECHANICAL_DESIGN.md#mechanical-specifications) · [CAD Design Gallery](../README.md#cad-design-gallery)
 
