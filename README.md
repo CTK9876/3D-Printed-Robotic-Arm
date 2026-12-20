@@ -6,7 +6,7 @@
 
 **Onshape** &nbsp;•&nbsp; **FDM 3D Printing** &nbsp;•&nbsp; **Arduino / C++** &nbsp;•&nbsp; **Servo Control**
 
-For my first robotics project, I designed and built a 3D-printed robotic arm in Onshape and wrote Arduino/C++ firmware for a separate dual-joystick controller. The prototype integrates servo-driven joints, a geared gripper, and embedded electronics.
+I modeled this 3D-printed robotic arm in Onshape, built the prototype, and wrote Arduino/C++ firmware for its separate dual-joystick controller. The prototype integrates servo-driven joints, a geared gripper, and embedded electronics.
 
 [Prototype photos](Images/Final-Assembly/) · [Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Arduino sketch](Firmware/Robotic_Arm_Porject_2.ino)
 
