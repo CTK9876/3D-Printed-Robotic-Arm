@@ -6,7 +6,7 @@
 
 **Onshape** &nbsp;•&nbsp; **FDM 3D Printing** &nbsp;•&nbsp; **Arduino / C++** &nbsp;•&nbsp; **Servo Control**
 
-For my first robotics project, I designed and built a 3D-printed robotic arm in Onshape and wrote Arduino/C++ firmware for a separate dual-joystick controller. The prototype integrates servo-driven joints, a geared gripper, and embedded electronics.
+I modeled this 3D-printed robotic arm in Onshape, built the prototype, and wrote Arduino/C++ firmware for its separate dual-joystick controller. The prototype integrates servo-driven joints, a geared gripper, and embedded electronics.
 
 [Prototype photos](Images/Final-Assembly/) · [Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Arduino sketch](Firmware/Robotic_Arm_Porject_2.ino)
 
@@ -41,7 +41,6 @@ For my first robotics project, I designed and built a 3D-printed robotic arm in 
 | **Engineering iterations** | [Design Challenges & Improvements](Documentation/DESIGN_ITERATIONS.md) | Joystick remapping, alignment, printed-part revisions and startup-motion investigation |
 | **Testing & validation** | [Testing & Validation](Documentation/TESTING_AND_VALIDATION.md) | Prototype checks and observations |
 | **Project specifications** | [Project Facts](Documentation/PROJECT_FACTS.md) | Firmware facts, CAD dimensions, hardware and materials |
-| **Career presentation** | [Resume & Interview Summary](Documentation/PORTFOLIO_SUMMARY.md) | Concise engineering experience bullets and interview discussion topics |
 
 > **For reviewers:** [See the real build photos](#3d-printed-robotic-arm) · [Inspect the original code](Firmware/Robotic_Arm_Porject_2.ino) · [Review the engineering challenges](#engineering-challenges-and-design-iterations) · [See project evidence](#project-evidence)
 
@@ -125,7 +124,7 @@ Other code constants: **PCA9685 at 50 Hz**, joystick center **512**, servo pulse
 | Total base height | 2.8 | 71.12 | CAD dimension |
 | Arm overall length, outside end to outside end | 9.175 | 233.05 | CAD dimension |
 | Forearm overall length, outside end to outside end | 7.1 | 180.34 | CAD dimension |
-| Maximum gripper opening | ≈ 4 | ≈ 101.6 | Physical estimate |
+| Maximum gripper opening (two-finger configuration) | ≈ 4 | ≈ 101.6 | Physical estimate |
 | Overall height in upright posture | ≈ 20.5 | ≈ 520.7 | Physical estimate |
 
 The calculated end-circle center spacings are 7.0 in (177.8 mm) for the arm (L1) and 5.5 in (139.7 mm) for the forearm (L2). They represent joint distances only if the end geometry matches the calculation and the servo axes pass through the corresponding centers.
@@ -243,8 +242,7 @@ Practical DfAM considerations included print orientation, supports, fastening fe
 │   ├── MANUFACTURING_AND_ASSEMBLY.md
 │   ├── DESIGN_ITERATIONS.md
 │   ├── TESTING_AND_VALIDATION.md
-│   ├── PROJECT_FACTS.md
-│   └── PORTFOLIO_SUMMARY.md
+│   └── PROJECT_FACTS.md
 └── .gitignore
 ```
 

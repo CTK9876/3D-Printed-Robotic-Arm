@@ -13,10 +13,10 @@ int elbowCh = 2;      // 180 degree servo
 int gripperCh = 3;    // small 180 degree servo
 
 // Joystick pins
-int joy1X = A0;   // Base
-int joy1Y = A1;   // Shoulder
-int joy2X = A2;   // Elbow
-int joy2Y = A3;   // Gripper
+int joy1X = A0;   // Shoulder
+int joy1Y = A1;   // Base
+int joy2X = A2;   // Gripper
+int joy2Y = A3;   // Elbow
 
 // Servo starting angles
 int baseAngle = 135;

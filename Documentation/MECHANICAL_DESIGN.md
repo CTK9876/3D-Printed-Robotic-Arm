@@ -62,7 +62,7 @@ If L1, L2, and the mount extension are collinear in a straightened pose, their s
 
 | Dimension | Inches | Millimeters |
 | --- | ---: | ---: |
-| Maximum gripper opening | ≈ 4 | ≈ 101.6 |
+| Maximum gripper opening (two-finger configuration) | ≈ 4 | ≈ 101.6 |
 | Overall height in upright posture | ≈ 20.5 | ≈ 520.7 |
 
 [Onshape assembly](https://cad.onshape.com/documents/f33f522996e0dfd9410443b2/w/e7d4a2d9cf9717bb76fad9cf/e/da32d2e6a1b89454c6939721?renderMode=0&uiState=6afa6ab0cf5d158f1eb5acda) · [Assembly drawing RA-ASM-001](../CAD/Drawings/RA-ASM-001.jpg)
